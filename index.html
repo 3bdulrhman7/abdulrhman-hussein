@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Abdulrhman Hussein — Frontend Developer Portfolio">
+    <title>Abdulrhman Hussein | Frontend Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-grid"></div>
+    <div class="glow glow-one"></div>
+    <div class="glow glow-two"></div>
+
+    <header class="navbar">
+        <a href="#" class="logo">AH<span>.</span></a>
+        <nav class="nav-links">
+            <a href="#home" class="active">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+        <a href="#contact" class="nav-contact">Let's Talk</a>
+        <button class="menu-btn" id="menuBtn" aria-label="Open menu">
+            <span></span><span></span>
+        </button>
+    </header>
+
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </div>
+
+    <main id="home">
+        <section class="hero">
+            <div class="hero-content">
+                <div class="availability">
+                    <span class="status-dot"></span>
+                    Available for freelance work
+                </div>
+                <p class="eyebrow">FRONTEND DEVELOPER</p>
+                <h1>Abdulrhman <span>Hussein</span></h1>
+                <p class="hero-description">
+                    I build modern, responsive websites that turn ideas into clean and engaging digital experiences.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">View My Work <span>↗</span></a>
+                    <a href="#contact" class="btn btn-secondary">Let's Work Together</a>
+                </div>
+                <div class="hero-socials">
+                    <a href="#" aria-label="GitHub">GH</a>
+                    <a href="#" aria-label="LinkedIn">IN</a>
+                    <a href="#" aria-label="Instagram">IG</a>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="code-card">
+                    <div class="card-top">
+                        <div class="window-buttons"><span></span><span></span><span></span></div>
+                        <span class="card-title">portfolio.js</span>
+                    </div>
+                    <div class="code-content">
+                        <div><span class="line-number">01</span> <span class="code-purple">const</span> <span class="code-white">developer</span> =</div>
+                        <div class="indent">{</div>
+                        <div class="indent-2"><span class="code-blue">name:</span> <span class="code-green">"Abdulrhman Hussein"</span></div>
+                        <div class="indent-2"><span class="code-blue">role:</span> <span class="code-green">"Frontend Developer"</span></div>
+                        <div class="indent-2"><span class="code-blue">creative:</span> <span class="code-orange">true</span></div>
+                        <div class="indent-2"><span class="code-blue">responsive:</span> <span class="code-orange">true</span></div>
+                        <div class="indent">}</div>
+                        <div class="cursor-line"><span class="line-number">08</span><span class="typing-cursor"></span></div>
+                    </div>
+                    <div class="card-footer"><span>●</span> Building something new...</div>
+                </div>
+                <div class="floating-badge badge-one"><span>✦</span> Clean UI</div>
+                <div class="floating-badge badge-two"><span>⌁</span> Responsive</div>
+            </div>
+        </section>
+
+        <div class="scroll-indicator"><span>SCROLL TO EXPLORE</span><div class="scroll-line"></div></div>
+    </main>
+
+    <section id="about" class="placeholder-section"><p>ABOUT</p><h2>More about Abdulrhman.</h2></section>
+    <section id="services" class="placeholder-section"><p>SERVICES</p><h2>What I can build for you.</h2></section>
+    <section id="projects" class="placeholder-section"><p>PROJECTS</p><h2>Selected work.</h2></section>
+    <section id="contact" class="placeholder-section"><p>CONTACT</p><h2>Let's build something together.</h2></section>
+
+    <script src="script.js"></script>
+</body>
+</html>
